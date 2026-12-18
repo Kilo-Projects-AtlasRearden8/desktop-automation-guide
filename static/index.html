@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Desktop Automation Guide &mdash; Asdale Dynamics, LLC</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="inner">
+    <div>
+      <h1>Desktop Automation Guide</h1>
+      <p>Renaming files &middot; organizing downloads &middot; filling forms &mdash; local-first, safety first, no subscriptions.</p>
+    </div>
+    <nav class="site-nav">
+      <a href="getting-started.html">Getting started</a>
+      <a href="renaming-files.html">Renaming files</a>
+      <a href="organizing-downloads.html">Organizing downloads</a>
+      <a href="filling-forms.html">Filling forms</a>
+      <a href="checklist.html">Checklist</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<article>
+<h1>Welcome</h1>
+<p>This is the beginner&rsquo;s manual for automating repetitive desktop tasks,
+published by <strong>Asdale Dynamics, LLC</strong>. You will learn to rename
+files in batches, move your Downloads folder into tidy dated folders, and fill
+out forms &mdash; all with free tools already on your computer, nothing uploaded,
+nothing subscribed to.</p>
+
+<p>You do not need to be a programmer. You just need a computer and about thirty
+minutes to follow along.</p>
+
+<div class="callout">
+<strong>Safety first.</strong> Every script in this guide supports
+<code>--dry-run</code>, so you can preview every change before it happens. Back up
+your folder before you start.
+</div>
+
+<h2>What&rsquo;s in this guide</h2>
+<ul>
+<li><a href="getting-started.html">Getting started</a> &mdash; install Python, run
+your first script, and learn the safety habits.</li>
+<li><a href="renaming-files.html">Renaming files</a> &mdash; batch-rename photos,
+documents, and downloads with one command.</li>
+<li><a href="organizing-downloads.html">Organizing downloads</a> &mdash; move your
+Downloads folder into dated folders by category.</li>
+<li><a href="filling-forms.html">Filling forms</a> &mdash; fill out a local HTML
+form from a data file, with nothing sent to the internet.</li>
+<li><a href="checklist.html">Printable starter checklist</a> &mdash; keep it by
+your desk.</li>
+</ul>
+
+<h2>Your first command</h2>
+<pre><code>python3 scripts/rename_files.py ~/desktop-automation-practice --pattern "*.jpg" \
+    --replacement "trip_{n}.jpg" --dry-run</code></pre>
+
+<p>That previews renaming two photos. If the preview looks right, run the same
+command without <code>--dry-run</code> and confirm with <code>y</code>.</p>
+
+<h2>Read the full manual</h2>
+<p>The complete guides are also available as Markdown in the
+<code>docs/</code> folder of this project:</p>
+<ul>
+<li><a href="../docs/getting-started.md">docs/getting-started.md</a></li>
+<li><a href="../docs/renaming-files.md">docs/renaming-files.md</a></li>
+<li><a href="../docs/organizing-downloads.md">docs/organizing-downloads.md</a></li>
+<li><a href="../docs/filling-forms.md">docs/filling-forms.md</a></li>
+<li><a href="../docs/checklist.md">docs/checklist.md</a></li>
+</ul>
+
+<p>The automation scripts live in <code>scripts/</code> and the tests in
+<code>tests/</code>. Run them with:</p>
+<pre><code>python3 -m pytest tests -q</code></pre>
+
+<p>Published by <strong>Asdale Dynamics, LLC</strong>. Local-first, beginner
+friendly, no secrets, no cloud.</p>
+</article>
+</main>
+
+<footer class="site-footer">
+  <div class="inner">
+    &copy; 2026 Asdale Dynamics, LLC. All rights reserved.
+  </div>
+</footer>
+</body>
+</html>

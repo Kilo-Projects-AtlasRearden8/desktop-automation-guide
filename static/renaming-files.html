@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Renaming Files &mdash; Desktop Automation Guide &mdash; Asdale Dynamics, LLC</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="inner">
+    <div>
+      <h1>Renaming Files</h1>
+      <p>Batch-rename photos, documents, and downloads with one command.</p>
+    </div>
+    <nav class="site-nav">
+      <a href="index.html">Home</a>
+      <a href="getting-started.html">Getting started</a>
+      <a href="organizing-downloads.html">Organizing downloads</a>
+      <a href="filling-forms.html">Filling forms</a>
+      <a href="checklist.html">Checklist</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<article>
+<h1>Renaming files in bulk</h1>
+<p>Renaming one file takes seconds. Renaming fifty takes ten minutes. The rename
+script does a whole folder in one command, safely.</p>
+
+<h2>Basic usage</h2>
+<pre><code>python3 scripts/rename_files.py &lt;folder&gt; --pattern "*.jpg" \
+    --replacement "photo_{n}.jpg" --dry-run</code></pre>
+
+<p>{<code>n</code>} becomes a counter: <code>001</code>, <code>002</code>,
+<code>003</code>. Always run <code>--dry-run</code> first, then confirm with
+<code>y</code>.</p>
+
+<h2>Real example &mdash; a nurse&rsquo;s pay stubs</h2>
+<pre><code>python3 scripts/rename_files.py ~/Downloads/paystubs --pattern "*.pdf" \
+    --replacement "paystub_{n}.pdf"</code></pre>
+
+<p>This turns <code>download.pdf</code>, <code>download (1).pdf</code> into
+<code>paystub_001.pdf</code>, <code>paystub_002.pdf</code>.</p>
+
+<h2>Patterns</h2>
+<table>
+<tr><th>Pattern</th><th>Matches</th></tr>
+<tr><td><code>*</code></td><td>All files</td></tr>
+<tr><td><code>*.jpg</code></td><td>JPEG images</td></tr>
+<tr><td><code>*.pdf</code></td><td>PDF files</td></tr>
+<tr><td><code>invoice_*</code></td><td>Files starting with invoice_</td></tr>
+</table>
+
+<p>The script never overwrites files; collisions get <code>_1</code>,
+<code>_2</code>, and so on.</p>
+
+<p>Read the full guide:
+<a href="../docs/renaming-files.md">docs/renaming-files.md</a></p>
+
+<p><a href="index.html">&larr; Back to home</a> &middot;
+<a href="organizing-downloads.html">Next: Organizing downloads &rarr;</a></p>
+</article>
+</main>
+
+<footer class="site-footer">
+  <div class="inner">&copy; 2026 Asdale Dynamics, LLC.</div>
+</footer>
+</body>
+</html>

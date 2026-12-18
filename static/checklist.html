@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Starter Checklist &mdash; Desktop Automation Guide &mdash; Asdale Dynamics, LLC</title>
+<link rel="stylesheet" href="style.css">
+<style>
+@media print {
+  body { background: #fff; color: #000; }
+  header, footer, .no-print { display: none !important; }
+  main { max-width: 100%; padding: 0; }
+  a { text-decoration: none; color: #000; }
+  .checkbox { display: inline-block; width: 1rem; height: 1rem; border: 1px solid #000; border-radius: 2px; margin-right: 0.5rem; vertical-align: middle; }
+}
+body {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+</style>
+</head>
+<body>
+<header class="site-header no-print">
+  <div class="inner">
+    <div>
+      <h1>Desktop Automation Starter Checklist</h1>
+      <p>Print this and keep it by your computer. Published by Asdale Dynamics, LLC.</p>
+    </div>
+    <nav class="site-nav">
+      <a href="index.html">Home</a>
+      <a href="getting-started.html">Getting started</a>
+      <a href="renaming-files.html">Renaming files</a>
+      <a href="organizing-downloads.html">Organizing downloads</a>
+      <a href="filling-forms.html">Filling forms</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<article>
+<h1>Desktop Automation Starter Checklist</h1>
+<p><strong>Printable.</strong> Keep this sheet by your desk.</p>
+
+<h2>Before you start</h2>
+<p><span class="checkbox"></span> Python 3 installed (<code>python3 --version</code> shows 3.8+)</p>
+<p><span class="checkbox"></span> Terminal / command prompt ready</p>
+<p><span class="checkbox"></span> Text editor available</p>
+<p><span class="checkbox"></span> You know the folder path to work on (e.g. <code>~/Downloads</code>)</p>
+
+<h2>Before every automation run</h2>
+<p><span class="checkbox"></span> Backed up the folder</p>
+<p><span class="checkbox"></span> Ran with <code>--dry-run</code> and read the preview</p>
+<p><span class="checkbox"></span> Preview shows the changes I expect</p>
+<p><span class="checkbox"></span> No passwords or secrets in any data file</p>
+
+<h2>Renaming files</h2>
+<p><span class="checkbox"></span> Chose folder and pattern (<code>--pattern "*.jpg"</code>)</p>
+<p><span class="checkbox"></span> Chose replacement with <code>{n}</code> (<code>--replacement "photo_{n}.jpg"</code>)</p>
+<p><span class="checkbox"></span> Dry-run checked each <code>old -&gt; new</code> line</p>
+<p><span class="checkbox"></span> Confirmed with <code>y</code> (or added <code>--yes</code>)</p>
+
+<h2>Organizing downloads</h2>
+<p><span class="checkbox"></span> Backed up Downloads folder</p>
+<p><span class="checkbox"></span> Dry-run checked dated category folders</p>
+<p><span class="checkbox"></span> Confirmed with <code>y</code> (or added <code>--yes</code>)</p>
+<p><span class="checkbox"></span> Opened a dated folder and confirmed files inside</p>
+
+<h2>Filling forms</h2>
+<p><span class="checkbox"></span> HTML form file and JSON data file ready</p>
+<p><span class="checkbox"></span> JSON keys match form <code>name</code> attributes exactly</p>
+<p><span class="checkbox"></span> Output opened in browser and reviewed</p>
+<p><span class="checkbox"></span> No passwords or secrets in JSON</p>
+<p><span class="checkbox"></span> Did not submit unless intended</p>
+
+<h2>Weekly habit</h2>
+<p><span class="checkbox"></span> First Saturday: organize Downloads</p>
+<p><span class="checkbox"></span> Rename new downloads as needed</p>
+<p><span class="checkbox"></span> Back up important folders monthly</p>
+
+<h2>Safety rules</h2>
+<ol>
+<li>Always <code>--dry-run</code> first.</li>
+<li>Back up before changing anything.</li>
+<li>Scripts never delete or overwrite your files.</li>
+<li>Everything stays on your computer. Nothing goes to the cloud.</li>
+</ol>
+
+<p><em>Published by Asdale Dynamics, LLC. Local-first, beginner friendly.</em></p>
+
+<p><a href="index.html">&larr; Back to home</a></p>
+</article>
+</main>
+
+<footer class="site-footer no-print">
+  <div class="inner">&copy; 2026 Asdale Dynamics, LLC.</div>
+</footer>
+</body>
+</html>

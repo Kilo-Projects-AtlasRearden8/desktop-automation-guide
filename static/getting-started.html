@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Getting Started &mdash; Desktop Automation Guide &mdash; Asdale Dynamics, LLC</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="inner">
+    <div>
+      <h1>Getting Started</h1>
+      <p>Install Python, run your first script safely, and learn the safety habits.</p>
+    </div>
+    <nav class="site-nav">
+      <a href="index.html">Home</a>
+      <a href="renaming-files.html">Renaming files</a>
+      <a href="organizing-downloads.html">Organizing downloads</a>
+      <a href="filling-forms.html">Filling forms</a>
+      <a href="checklist.html">Checklist</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<article>
+<h1>Getting started with desktop automation</h1>
+<p>This guide walks you through renaming files, moving downloads into tidy
+folders, and filling out forms &mdash; all with free tools already on your
+computer, no subscriptions, and nothing sent to the cloud. It is published by
+<strong>Asdale Dynamics, LLC</strong>.</p>
+
+<p>You do not need to be a programmer. You just need a computer and about thirty
+minutes.</p>
+
+<h2>What you need</h2>
+<ul>
+<li>A computer &mdash; Windows, Mac, or Linux.</li>
+<li>Python 3 (version 3.8 or newer).</li>
+<li>A text editor &mdash; Notepad, TextEdit, or any editor you like.</li>
+</ul>
+
+<h2>Check that Python works</h2>
+<pre><code>python3 --version</code></pre>
+
+<p>You should see something like <code>Python 3.11.x</code>. On Windows, try
+<code>python --version</code> if <code>python3</code> is not found.</p>
+
+<h2>Your first dry run</h2>
+<pre><code>mkdir -p ~/desktop-automation-practice
+cd ~/desktop-automation-practice
+touch vacation.jpg party.jpg receipt.pdf
+python3 scripts/rename_files.py ~/desktop-automation-practice --pattern "*.jpg" \
+    --replacement "trip_{n}.jpg" --dry-run</code></pre>
+
+<p>Read the preview, then run without <code>--dry-run</code> and confirm with
+<code>y</code>.</p>
+
+<h2>Safety habits</h2>
+<div class="callout">
+<strong>Always</strong> back up first, run with <code>--dry-run</code>, read the
+preview, then run for real. Use <code>--yes</code> only after you trust the
+script. Nothing is uploaded to the internet.
+</div>
+
+<h2>Run the tests</h2>
+<pre><code>python3 -m pytest tests -q</code></pre>
+
+<p>Read the full guide:
+<a href="../docs/getting-started.md">docs/getting-started.md</a></p>
+
+<p><a href="index.html">&larr; Back to home</a> &middot;
+<a href="renaming-files.html">Next: Renaming files &rarr;</a></p>
+</article>
+</main>
+
+<footer class="site-footer">
+  <div class="inner">&copy; 2026 Asdale Dynamics, LLC.</div>
+</footer>
+</body>
+</html>

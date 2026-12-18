@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Organizing Downloads &mdash; Desktop Automation Guide &mdash; Asdale Dynamics, LLC</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="inner">
+    <div>
+      <h1>Organizing Downloads</h1>
+      <p>Move your Downloads folder into dated folders by category.</p>
+    </div>
+    <nav class="site-nav">
+      <a href="index.html">Home</a>
+      <a href="getting-started.html">Getting started</a>
+      <a href="renaming-files.html">Renaming files</a>
+      <a href="filling-forms.html">Filling forms</a>
+      <a href="checklist.html">Checklist</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<article>
+<h1>Organizing your Downloads folder</h1>
+<p>The Downloads folder is where clutter goes to hide. The organize script moves
+your files into dated folders like <code>2026-12-18_images/</code> and
+<code>2026-12-18_documents/</code>.</p>
+
+<h2>Basic usage</h2>
+<pre><code>python3 scripts/organize_downloads.py ~/Downloads --dry-run
+python3 scripts/organize_downloads.py ~/Downloads --yes</code></pre>
+
+<h2>Categories</h2>
+<table>
+<tr><th>Category</th><th>Extensions</th></tr>
+<tr><td>images</td><td>.jpg, .jpeg, .png, .gif, .webp, .svg</td></tr>
+<tr><td>documents</td><td>.pdf, .docx, .xlsx, .pptx, .txt, .csv</td></tr>
+<tr><td>archives</td><td>.zip, .rar, .7z, .tar, .gz</td></tr>
+<tr><td>audio</td><td>.mp3, .wav, .flac, .aac</td></tr>
+<tr><td>video</td><td>.mp4, .mov, .avi, .mkv</td></tr>
+<tr><td>installers</td><td>.exe, .msi, .pkg, .dmg</td></tr>
+<tr><td>other</td><td>everything else</td></tr>
+</table>
+
+<p>Files are never overwritten &mdash; collisions get <code>_1</code>,
+<code>_2</code>, and so on.</p>
+
+<h2>Monthly routine</h2>
+<ol>
+<li>Back up: <code>cp -r ~/Downloads ~/Downloads-backup-$(date +%F)</code></li>
+<li>Preview: <code>python3 scripts/organize_downloads.py ~/Downloads --dry-run</code></li>
+<li>Run: <code>python3 scripts/organize_downloads.py ~/Downloads --yes</code></li>
+</ol>
+
+<p>Read the full guide:
+<a href="../docs/organizing-downloads.md">docs/organizing-downloads.md</a></p>
+
+<p><a href="index.html">&larr; Back to home</a> &middot;
+<a href="filling-forms.html">Next: Filling forms &rarr;</a></p>
+</article>
+</main>
+
+<footer class="site-footer">
+  <div class="inner">&copy; 2026 Asdale Dynamics, LLC.</div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Filling Forms &mdash; Desktop Automation Guide &mdash; Asdale Dynamics, LLC</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="inner">
+    <div>
+      <h1>Filling Forms</h1>
+      <p>Fill a local HTML form from a JSON data file &mdash; nothing sent to the internet.</p>
+    </div>
+    <nav class="site-nav">
+      <a href="index.html">Home</a>
+      <a href="getting-started.html">Getting started</a>
+      <a href="renaming-files.html">Renaming files</a>
+      <a href="organizing-downloads.html">Organizing downloads</a>
+      <a href="checklist.html">Checklist</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<article>
+<h1>Filling forms safely on your computer</h1>
+<p>The fill script takes an HTML form and a JSON data file you control, and
+produces a filled-in copy you can open in your browser. Nothing is submitted.
+Nothing goes online.</p>
+
+<h2>Basic usage</h2>
+<pre><code>python3 scripts/fill_form.py scripts/templates/practice_form.json \
+    scripts/templates/practice_form.html output/filled_form.html</code></pre>
+
+<h2>Example data</h2>
+<pre><code>{
+  "first_name": "Dylan",
+  "last_name": "Asdale",
+  "email": "dylan@example.com",
+  "newsletter": "yes"
+}</code></pre>
+
+<p>Each JSON key must match a form field&rsquo;s <code>name</code> attribute
+exactly. The matching drop-down option gets <code>selected</code>.</p>
+
+<div class="callout">
+<strong>Safety.</strong> Never put passwords or secrets in the JSON file. The
+script never submits anything to the internet.
+</div>
+
+<p>Read the full guide:
+<a href="../docs/filling-forms.md">docs/filling-forms.md</a></p>
+
+<p><a href="index.html">&larr; Back to home</a> &middot;
+<a href="checklist.html">Next: Checklist &rarr;</a></p>
+</article>
+</main>
+
+<footer class="site-footer">
+  <div class="inner">&copy; 2026 Asdale Dynamics, LLC.</div>
+</footer>
+</body>
+</html>
