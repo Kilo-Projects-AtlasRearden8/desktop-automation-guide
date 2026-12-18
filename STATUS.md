@@ -20,7 +20,7 @@ computer, nothing is uploaded, and no subscriptions are required.
 ### Docs (`docs/`)
 - `getting-started.md` (3432 words)
 - `renaming-files.md` (3010 words)
-- `organizing-downloads.md` (2828 words + appendix)
+- `organizing-downloads.md` (3009 words)
 - `filling-forms.md` (3053 words)
 - `checklist.md` — printable starter checklist
 
@@ -80,6 +80,9 @@ Open `output/filled_form.html` in a browser to review.
 - No `.github/workflows` files. No stubs, TODOs, or placeholder content.
 - No secrets, API keys, or personal data in any file.
 - Credit to Asdale Dynamics, LLC appears in README.md and LICENSE.
+- All 4 guide docs exceed 3000 words (3009–3432 words each).
+- Static HTML site renders correctly with working local links.
+- LICENSE contains exact copyright line: `Copyright (c) 2026 Asdale Dynamics, LLC`.
 
 ## Known gaps
 
